@@ -62,7 +62,7 @@ export default function CelebrantGallery() {
       const seconds = previous ? Math.min((timestamp - previous) / 1000, .05) : 0;
       previous = timestamp;
       if (visible && !document.hidden && Date.now() - lastInteraction.current > 4500 && loopWidth.current > 0) {
-        position += seconds * (window.matchMedia("(max-width: 639px)").matches ? 28 : 38);
+        position += seconds * (window.matchMedia("(max-width: 639px)").matches ? 46 : 64);
         if (position >= loopWidth.current) position -= loopWidth.current;
         container!.scrollLeft = position;
       } else position = container!.scrollLeft;
