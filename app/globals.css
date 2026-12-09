@@ -56,6 +56,19 @@
   --animate-curtain-left: curtain-left 3s cubic-bezier(.76,0,.24,1) both;
   --animate-curtain-right: curtain-right 3s cubic-bezier(.76,0,.24,1) both;
   --animate-opening-title: opening-title 3s ease both;
+  --animate-opening-star: opening-star 2.8s cubic-bezier(.22,1,.36,1) both;
+  --animate-opening-line: opening-line .85s cubic-bezier(.22,1,.36,1) .4s both;
+  @keyframes opening-star {
+    0% { opacity: 0; transform: translateY(18px) rotate(-25deg) scale(.4); }
+    18% { opacity: .8; transform: translateY(0) rotate(0deg) scale(1); }
+    55% { opacity: .9; transform: translateY(-7px) rotate(12deg) scale(1.05); }
+    75% { opacity: .8; }
+    100% { opacity: 0; transform: translateY(-28px) rotate(28deg) scale(.8); visibility: hidden; }
+  }
+  @keyframes opening-line {
+    from { stroke-dashoffset: 1; }
+    to { stroke-dashoffset: 0; }
+  }
   --animate-hero-arrive: hero-arrive .85s cubic-bezier(.22,1,.36,1) 2.65s both;
   --animate-hero-photos: hero-arrive 1s cubic-bezier(.22,1,.36,1) 2.9s both;
   --animate-hero-drift: hero-drift 6s ease-in-out 3.8s 2;
